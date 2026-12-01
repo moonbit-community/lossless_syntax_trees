@@ -3,7 +3,3 @@ import {
 }
 
 warnings = "-1"
-
-options(
-  dependencies: { "moonbitlang/core": "0.1.0" },
-)
